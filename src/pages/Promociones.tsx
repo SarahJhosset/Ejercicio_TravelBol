@@ -1,16 +1,24 @@
 import promocion from '../assets/promocion.jpg';
 import { Link } from "react-router-dom";
+import { Helmet } from "react-helmet-async";
 
 function Promociones() {
   return (
-    <div>
-
+    <main className="page">
+      <Helmet>
+        <title>Promociones de viaje | TravelBol</title>
+        <meta
+          name="description"
+          content="Conoce las promociones de temporada de TravelBol para Uyuni, Cusco, Río de Janeiro y Cartagena."
+        />
+      </Helmet>
       <h1>Promociones de Temporada</h1>
-
       <img
         src={promocion}
+        alt="Promoción de temporada para viajar"
+        width={1108}
+        height={980}
       />
-
       <ul>
 
         <li>
@@ -38,8 +46,7 @@ function Promociones() {
       <Link to="/">
         ← Volver al Inicio
       </Link>
-
-    </div>
+    </main>
   );
 }
 

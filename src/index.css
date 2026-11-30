@@ -66,6 +66,40 @@ body {
   margin: 0;
 }
 
+.page {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0 20px 32px;
+}
+
+.page img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto 24px;
+}
+
+.page p {
+  margin: 0 auto 16px;
+  max-width: 65ch;
+}
+
+.page nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.page a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  padding: 8px 12px;
+  box-sizing: border-box;
+}
+
 h1,
 h2 {
   font-family: var(--heading);
